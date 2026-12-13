@@ -1,0 +1,27 @@
+# Object files and libraries
+*.o
+*.a
+*.so
+*.d
+
+# Generated executables and build directories
+/part1/lab1
+/part1/lab1_self
+/part1/ref_*
+/part1/listings/
+/part1/results/
+/part1/compiler_evidence.txt
+/part1/gcc_opt.dump
+/part2/build/
+/part2/results/
+/results_lab1_N13.zip
+
+# Local IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Python bytecode
+__pycache__/
+*.py[cod]
